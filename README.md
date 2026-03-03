@@ -8,6 +8,7 @@ Follow the links below to the recipes themselves:
 - [Bean stew with dumplings](./bean-stew-with-dumplings.md)
 - [Broccoli and cauliflower cheese](./broccoli-and-cauliflower-cheese.md)
 - [Cheese sauce](./cheese-sauce.md)
+- [Chickpea and sweet potato curry](./chickpea-and-sweet-potato-curry.md)
 - [Chickpea curry](./chickpea-curry.md)
 - [Daal](./daal.md)
 - [Enchiladas](./enchiladas.md)
