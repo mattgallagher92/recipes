@@ -10,6 +10,7 @@ Follow the links below to the recipes themselves:
 - [Cheese sauce](./cheese-sauce.md)
 - [Chickpea and sweet potato curry](./chickpea-and-sweet-potato-curry.md)
 - [Chickpea curry](./chickpea-curry.md)
+- [Couscous salad](./couscous-salad.md)
 - [Daal](./daal.md)
 - [Enchiladas](./enchiladas.md)
 - [Goan curry](./goan-curry.md)
